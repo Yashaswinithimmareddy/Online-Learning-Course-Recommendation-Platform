@@ -1,0 +1,10 @@
+{
+  "views": 5,
+  "enrolls": 5,
+  "completedEnrollments": 2,
+  "totalInteractions": 20,
+  "enrollConversionPct": 100,
+  "lessonCompletionPct": 100,
+  "quizPassRatePct": 100,
+  "recommendationCtrPct": 40
+}

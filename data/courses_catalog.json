@@ -1,0 +1,652 @@
+[
+  {
+    "id": "course-py-etl",
+    "title": "Python for Data Engineering & ETL Pipelines",
+    "subtitle": "Build production batch and incremental ETL workflows",
+    "desc": "Master Python, pandas, SQLAlchemy, and data validation to build fault-tolerant ETL pipelines and analytical warehouses.",
+    "level": "BEGINNER",
+    "tags": [
+      "python",
+      "etl",
+      "data-engineering",
+      "pipelines"
+    ],
+    "thumbUrl": "",
+    "authorId": "user-inst-1",
+    "createdAt": "2026-12-06T08:37:34.289Z",
+    "skills": [
+      "ETL",
+      "Pandas",
+      "Python",
+      "SQL"
+    ],
+    "lessons": [
+      {
+        "id": "course-py-etl-l1",
+        "title": "Designing Idempotent ETL Pipelines",
+        "videoUrl": "https://cdn.learnpulse.dev/videos/course-py-etl-l1.mp4",
+        "contentMd": "# Idempotent ETL\nLearn partitioning, backfills, and schema contracts.",
+        "order": 1,
+        "durationS": 420
+      },
+      {
+        "id": "course-py-etl-l2",
+        "title": "Transforming DataFrames with Pandas",
+        "videoUrl": "https://cdn.learnpulse.dev/videos/course-py-etl-l2.mp4",
+        "contentMd": "# Pandas Vectorization\nReplace slow loops with vectorized joins and aggregations.",
+        "order": 2,
+        "durationS": 540
+      },
+      {
+        "id": "course-py-etl-l3",
+        "title": "Loading Warehouses & Exporting Parquet/CSV",
+        "videoUrl": "https://cdn.learnpulse.dev/videos/course-py-etl-l3.mp4",
+        "contentMd": "# Warehouse Loads\nUpserts, staging tables, and batch checkpoints.",
+        "order": 3,
+        "durationS": 480
+      }
+    ],
+    "quizzes": [
+      {
+        "id": "quiz-py-etl",
+        "title": "Data Engineering Fundamentals Check",
+        "items": [
+          {
+            "q": "Why should ETL jobs be idempotent?",
+            "options": [
+              "To allow safe retries without duplicates",
+              "To disable SQL indexes",
+              "To bypass schema validation"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "q": "Which pandas operation avoids Python row-by-row loops?",
+            "options": [
+              "iterrows()",
+              "Vectorized column operations",
+              "sleep()"
+            ],
+            "answerIndex": 1
+          }
+        ],
+        "passPct": 70
+      }
+    ],
+    "ratings": [
+      {
+        "id": "rat-1",
+        "stars": 5,
+        "comment": "Crystal clear ETL patterns!",
+        "createdAt": "2026-12-06T08:37:34.289Z",
+        "userName": "Rohan Mehta"
+      }
+    ],
+    "avgRating": 5,
+    "ratingsCount": 1
+  },
+  {
+    "id": "course-ml-sklearn",
+    "title": "Applied Machine Learning & Recommender Systems",
+    "subtitle": "TF-IDF, cosine similarity, collaborative filtering & evaluation",
+    "desc": "Build hybrid recommendation engines using Python, scikit-learn, TF-IDF vectorization, item-item co-occurrence, and precision@k metrics.",
+    "level": "INTERMEDIATE",
+    "tags": [
+      "ml",
+      "recommender",
+      "sklearn",
+      "nlp"
+    ],
+    "thumbUrl": "",
+    "authorId": "user-inst-1",
+    "createdAt": "2026-12-06T08:37:34.289Z",
+    "skills": [
+      "Machine Learning",
+      "Python",
+      "Scikit-Learn",
+      "TF-IDF"
+    ],
+    "lessons": [
+      {
+        "id": "course-ml-sklearn-l1",
+        "title": "TF-IDF & Cosine Similarity for Content Retrieval",
+        "videoUrl": "https://cdn.learnpulse.dev/videos/course-ml-sklearn-l1.mp4",
+        "contentMd": "# Content Similarity\nRepresent course metadata as sparse n-gram vectors.",
+        "order": 1,
+        "durationS": 510
+      },
+      {
+        "id": "course-ml-sklearn-l2",
+        "title": "Item-Item Co-Occurrence & Hybrid Ranking",
+        "videoUrl": "https://cdn.learnpulse.dev/videos/course-ml-sklearn-l2.mp4",
+        "contentMd": "# Hybrid Ranking\nCombine behavioral co-occurrence with content relevance and diversity.",
+        "order": 2,
+        "durationS": 600
+      }
+    ],
+    "quizzes": [
+      {
+        "id": "quiz-ml-sklearn",
+        "title": "Recommender Systems Quiz",
+        "items": [
+          {
+            "q": "What problem does content-based TF-IDF solve for new courses?",
+            "options": [
+              "Item cold-start",
+              "SQL deadlocks",
+              "CSS layout shifts"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "q": "Which similarity metric compares TF-IDF vectors by angle?",
+            "options": [
+              "Cosine similarity",
+              "Levenshtein distance",
+              "Hamming weight"
+            ],
+            "answerIndex": 0
+          }
+        ],
+        "passPct": 70
+      }
+    ],
+    "ratings": [
+      {
+        "id": "rat-925c2375",
+        "stars": 5,
+        "comment": "Excellent TF-IDF and co-occurrence breakdown!",
+        "createdAt": "2026-12-06T08:37:41.279Z",
+        "userName": "Asha Reddy"
+      },
+      {
+        "id": "rat-2",
+        "stars": 5,
+        "comment": "Great hybrid recommender walkthrough.",
+        "createdAt": "2026-12-06T08:37:34.289Z",
+        "userName": "Rohan Mehta"
+      }
+    ],
+    "avgRating": 5,
+    "ratingsCount": 2
+  },
+  {
+    "id": "course-nestjs-api",
+    "title": "Production REST APIs with NestJS, Prisma & PostgreSQL",
+    "subtitle": "Modular backend architecture, JWT auth, and DTO validation",
+    "desc": "Architect clean NestJS microservices with Prisma ORM, PostgreSQL migrations, JWT role guards, and automated Jest tests.",
+    "level": "INTERMEDIATE",
+    "tags": [
+      "nestjs",
+      "typescript",
+      "backend",
+      "api"
+    ],
+    "thumbUrl": "",
+    "authorId": "user-inst-1",
+    "createdAt": "2026-12-06T08:37:34.289Z",
+    "skills": [
+      "NestJS",
+      "PostgreSQL",
+      "Prisma",
+      "TypeScript"
+    ],
+    "lessons": [
+      {
+        "id": "course-nestjs-api-l1",
+        "title": "NestJS Modules, Controllers & DI",
+        "videoUrl": "https://cdn.learnpulse.dev/videos/course-nestjs-api-l1.mp4",
+        "contentMd": "# NestJS Architecture\nDependency injection and clean domain boundaries.",
+        "order": 1,
+        "durationS": 450
+      },
+      {
+        "id": "course-nestjs-api-l2",
+        "title": "JWT Auth, Role Guards & class-validator DTOs",
+        "videoUrl": "https://cdn.learnpulse.dev/videos/course-nestjs-api-l2.mp4",
+        "contentMd": "# Security\nGuard routes by role and validate every payload.",
+        "order": 2,
+        "durationS": 520
+      },
+      {
+        "id": "course-nestjs-api-l3",
+        "title": "Prisma Schemas, Relations & Indexes",
+        "videoUrl": "https://cdn.learnpulse.dev/videos/course-nestjs-api-l3.mp4",
+        "contentMd": "# Prisma ORM\nModel 1:N and M:N relationships cleanly.",
+        "order": 3,
+        "durationS": 560
+      }
+    ],
+    "quizzes": [
+      {
+        "id": "quiz-nestjs-api",
+        "title": "NestJS & Prisma Mastery Check",
+        "items": [
+          {
+            "q": "Which NestJS feature enforces request payload shapes?",
+            "options": [
+              "ValidationPipe with DTOs",
+              "Helmet headers",
+              "Cookie parser"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "q": "What does @UseGuards(JwtAuthGuard) protect?",
+            "options": [
+              "Authenticated routes",
+              "Static CSS files",
+              "Docker volumes"
+            ],
+            "answerIndex": 0
+          }
+        ],
+        "passPct": 70
+      }
+    ],
+    "ratings": [
+      {
+        "id": "rat-3",
+        "stars": 4,
+        "comment": "Strong Prisma and JWT examples.",
+        "createdAt": "2026-12-06T08:37:34.289Z",
+        "userName": "Meera Nair"
+      }
+    ],
+    "avgRating": 4,
+    "ratingsCount": 1
+  },
+  {
+    "id": "course-nextjs-ui",
+    "title": "Modern Full-Stack UI with Next.js App Router & Tailwind",
+    "subtitle": "Responsive dashboards, video players, and E2E testing",
+    "desc": "Create fast React applications using Next.js App Router, Tailwind CSS, interactive state management, and Playwright end-to-end tests.",
+    "level": "BEGINNER",
+    "tags": [
+      "nextjs",
+      "react",
+      "frontend",
+      "tailwind"
+    ],
+    "thumbUrl": "",
+    "authorId": "user-inst-1",
+    "createdAt": "2026-12-06T08:37:34.289Z",
+    "skills": [
+      "Next.js",
+      "React",
+      "Tailwind CSS",
+      "TypeScript"
+    ],
+    "lessons": [
+      {
+        "id": "course-nextjs-ui-l1",
+        "title": "App Router Layouts & Client Components",
+        "videoUrl": "https://cdn.learnpulse.dev/videos/course-nextjs-ui-l1.mp4",
+        "contentMd": "# App Router\nCompose shared navigation and dynamic route segments.",
+        "order": 1,
+        "durationS": 390
+      },
+      {
+        "id": "course-nextjs-ui-l2",
+        "title": "Interactive Learning Players & Progress Bars",
+        "videoUrl": "https://cdn.learnpulse.dev/videos/course-nextjs-ui-l2.mp4",
+        "contentMd": "# Player UX\nTrack watch time and trigger completion quizzes.",
+        "order": 2,
+        "durationS": 480
+      }
+    ],
+    "quizzes": [
+      {
+        "id": "quiz-nextjs-ui",
+        "title": "Next.js Frontend Quiz",
+        "items": [
+          {
+            "q": "Which file defines a dynamic route segment in Next.js App Router?",
+            "options": [
+              "[id]/page.tsx",
+              "route.css",
+              "next.env"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "q": "Which tool runs browser end-to-end tests in our stack?",
+            "options": [
+              "Playwright",
+              "Prettier",
+              "PostCSS"
+            ],
+            "answerIndex": 0
+          }
+        ],
+        "passPct": 70
+      }
+    ],
+    "ratings": [
+      {
+        "id": "rat-4",
+        "stars": 5,
+        "comment": "Clean App Router structure.",
+        "createdAt": "2026-12-06T08:37:34.289Z",
+        "userName": "Meera Nair"
+      }
+    ],
+    "avgRating": 5,
+    "ratingsCount": 1
+  },
+  {
+    "id": "course-fastapi-ml",
+    "title": "High-Speed ML Microservices with FastAPI & Pydantic",
+    "subtitle": "Serve scikit-learn models behind typed REST endpoints",
+    "desc": "Package Python ML pipelines into FastAPI services with Pydantic validation, health probes, and hot-reload model endpoints.",
+    "level": "INTERMEDIATE",
+    "tags": [
+      "fastapi",
+      "python",
+      "microservices",
+      "mlops"
+    ],
+    "thumbUrl": "",
+    "authorId": "user-inst-1",
+    "createdAt": "2026-12-06T08:37:34.289Z",
+    "skills": [
+      "Docker",
+      "FastAPI",
+      "Python",
+      "REST APIs"
+    ],
+    "lessons": [
+      {
+        "id": "course-fastapi-ml-l1",
+        "title": "Typed Contracts with Pydantic BaseModel",
+        "videoUrl": "https://cdn.learnpulse.dev/videos/course-fastapi-ml-l1.mp4",
+        "contentMd": "# Pydantic\nValidate request schemas automatically.",
+        "order": 1,
+        "durationS": 400
+      },
+      {
+        "id": "course-fastapi-ml-l2",
+        "title": "Batch Reload & Low-Latency Inference",
+        "videoUrl": "https://cdn.learnpulse.dev/videos/course-fastapi-ml-l2.mp4",
+        "contentMd": "# Inference\nPrecompute sparse matrices during /_load.",
+        "order": 2,
+        "durationS": 470
+      }
+    ],
+    "quizzes": [
+      {
+        "id": "quiz-fastapi-ml",
+        "title": "FastAPI Microservices Quiz",
+        "items": [
+          {
+            "q": "Which library validates FastAPI request bodies?",
+            "options": [
+              "Pydantic",
+              "Matplotlib",
+              "Seaborn"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "q": "Why precompute TF-IDF matrices on /_load?",
+            "options": [
+              "Fast query-time similarity",
+              "Skip Python imports",
+              "Avoid JSON"
+            ],
+            "answerIndex": 0
+          }
+        ],
+        "passPct": 70
+      }
+    ],
+    "ratings": [],
+    "avgRating": 0,
+    "ratingsCount": 0
+  },
+  {
+    "id": "course-search-meili",
+    "title": "Instant Search & Filtering with Meilisearch & Redis",
+    "subtitle": "Typo-tolerant indexing, facets, and low-latency caching",
+    "desc": "Design sub-50ms course discovery with Meilisearch filterable attributes, index sync hooks, and Redis caching queues.",
+    "level": "INTERMEDIATE",
+    "tags": [
+      "search",
+      "meilisearch",
+      "redis",
+      "caching"
+    ],
+    "thumbUrl": "",
+    "authorId": "user-inst-1",
+    "createdAt": "2026-12-06T08:37:34.289Z",
+    "skills": [
+      "Meilisearch",
+      "Node.js",
+      "Redis",
+      "Search"
+    ],
+    "lessons": [
+      {
+        "id": "course-search-meili-l1",
+        "title": "Configuring Filterable & Searchable Attributes",
+        "videoUrl": "https://cdn.learnpulse.dev/videos/course-search-meili-l1.mp4",
+        "contentMd": "# Search Indexing\nKeep documents synced on course create and update.",
+        "order": 1,
+        "durationS": 410
+      },
+      {
+        "id": "course-search-meili-l2",
+        "title": "Typo Tolerance & Faceted Discovery",
+        "videoUrl": "https://cdn.learnpulse.dev/videos/course-search-meili-l2.mp4",
+        "contentMd": "# Discovery\nFilter by level, skills, and minimum rating.",
+        "order": 2,
+        "durationS": 440
+      }
+    ],
+    "quizzes": [
+      {
+        "id": "quiz-search-meili",
+        "title": "Search & Caching Quiz",
+        "items": [
+          {
+            "q": "When should courses be synced to the search index?",
+            "options": [
+              "On create, update, and rating change",
+              "Once per year",
+              "Never"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "q": "What is Redis commonly used for in an LMS?",
+            "options": [
+              "Sessions, caching, and job queues",
+              "Storing 4K video binaries",
+              "Rendering SVG"
+            ],
+            "answerIndex": 0
+          }
+        ],
+        "passPct": 70
+      }
+    ],
+    "ratings": [],
+    "avgRating": 0,
+    "ratingsCount": 0
+  },
+  {
+    "id": "course-docker-k8s",
+    "title": "Docker Compose & Production Deployment for Microservices",
+    "subtitle": "Multi-container orchestration for Web, API, DB, Redis & ML",
+    "desc": "Containerize full-stack polyglot systems with multi-stage Dockerfiles, healthchecks, service dependencies, and observability.",
+    "level": "ADVANCED",
+    "tags": [
+      "docker",
+      "devops",
+      "containers",
+      "deployment"
+    ],
+    "thumbUrl": "",
+    "authorId": "user-inst-1",
+    "createdAt": "2026-12-06T08:37:34.289Z",
+    "skills": [
+      "CI/CD",
+      "Docker",
+      "Kubernetes",
+      "Observability"
+    ],
+    "lessons": [
+      {
+        "id": "course-docker-k8s-l1",
+        "title": "Multi-Service Docker Compose Networking",
+        "videoUrl": "https://cdn.learnpulse.dev/videos/course-docker-k8s-l1.mp4",
+        "contentMd": "# Compose\nWire Postgres, Redis, Meilisearch, NestJS, FastAPI, and Next.js.",
+        "order": 1,
+        "durationS": 500
+      },
+      {
+        "id": "course-docker-k8s-l2",
+        "title": "Healthchecks, Logs & KPI Monitoring",
+        "videoUrl": "https://cdn.learnpulse.dev/videos/course-docker-k8s-l2.mp4",
+        "contentMd": "# Hardening\nTrack conversion, completion, and CTR metrics.",
+        "order": 2,
+        "durationS": 530
+      }
+    ],
+    "quizzes": [
+      {
+        "id": "quiz-docker-k8s",
+        "title": "Containers & Hardening Quiz",
+        "items": [
+          {
+            "q": "How do services in docker-compose address Postgres?",
+            "options": [
+              "By service hostname (e.g. db:5432)",
+              "By browser URL",
+              "Via CSS"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "q": "Why run multi-stage Docker builds?",
+            "options": [
+              "Smaller, more secure runtime images",
+              "Disable networking",
+              "Skip tests"
+            ],
+            "answerIndex": 0
+          }
+        ],
+        "passPct": 70
+      }
+    ],
+    "ratings": [],
+    "avgRating": 0,
+    "ratingsCount": 0
+  },
+  {
+    "id": "course-sql-analytics",
+    "title": "PostgreSQL Performance & Product Analytics Engineering",
+    "subtitle": "Indexes, funnel queries, and retention KPIs",
+    "desc": "Write analytical SQL queries for LMS conversion funnels, cohort retention, and query optimization with composite indexes.",
+    "level": "ADVANCED",
+    "tags": [
+      "postgres",
+      "sql",
+      "analytics",
+      "kpi"
+    ],
+    "thumbUrl": "",
+    "authorId": "user-inst-1",
+    "createdAt": "2026-12-06T08:37:34.289Z",
+    "skills": [
+      "Analytics",
+      "PostgreSQL",
+      "SQL"
+    ],
+    "lessons": [
+      {
+        "id": "course-sql-analytics-l1",
+        "title": "Composite Indexes for Event Tables",
+        "videoUrl": "https://cdn.learnpulse.dev/videos/course-sql-analytics-l1.mp4",
+        "contentMd": "# Indexing\nSpeed up user_id + timestamp queries.",
+        "order": 1,
+        "durationS": 460
+      },
+      {
+        "id": "course-sql-analytics-l2",
+        "title": "Funnel & CTR KPI Queries",
+        "videoUrl": "https://cdn.learnpulse.dev/videos/course-sql-analytics-l2.mp4",
+        "contentMd": "# KPIs\nMeasure view-to-enroll and recommendation CTR.",
+        "order": 2,
+        "durationS": 510
+      }
+    ],
+    "quizzes": [
+      {
+        "id": "quiz-sql-analytics",
+        "title": "PostgreSQL Analytics Quiz",
+        "items": [
+          {
+            "q": "Which index helps filter interactions by user and time?",
+            "options": [
+              "Composite index on (userId, ts)",
+              "Random hash",
+              "No index"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "q": "How is enroll conversion rate defined?",
+            "options": [
+              "Enrollments / Course Views",
+              "Ratings / Lessons",
+              "Views / Users"
+            ],
+            "answerIndex": 0
+          }
+        ],
+        "passPct": 70
+      }
+    ],
+    "ratings": [],
+    "avgRating": 0,
+    "ratingsCount": 0
+  },
+  {
+    "id": "course-f4e0cf3a",
+    "title": "Vector Search & Retrieval-Augmented Generation",
+    "subtitle": "Embeddings, semantic indexing, and hybrid ranking",
+    "desc": "Combine dense embeddings with lexical TF-IDF and Meilisearch filters for production RAG.",
+    "level": "ADVANCED",
+    "tags": [
+      "rag",
+      "search",
+      "embeddings",
+      "python"
+    ],
+    "thumbUrl": "",
+    "authorId": "user-inst-1",
+    "createdAt": "2026-12-06T08:37:41.018Z",
+    "skills": [
+      "FastAPI",
+      "Python",
+      "Search",
+      "TF-IDF"
+    ],
+    "lessons": [
+      {
+        "id": "course-f4e0cf3a-l-b757ea",
+        "title": "Hybrid Lexical + Vector Retrieval",
+        "videoUrl": "",
+        "contentMd": "# Hybrid Retrieval\nCombine BM25/TF-IDF with dense embeddings.",
+        "order": 1,
+        "durationS": 360
+      }
+    ],
+    "quizzes": [],
+    "ratings": [],
+    "avgRating": 0,
+    "ratingsCount": 0
+  }
+]

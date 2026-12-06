@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LearnPulse — Online Learning & Course Recommendation Platform</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-50 text-slate-900 min-h-screen">
+  <header class="bg-white border-b sticky top-0 z-10">
+    <div class="max-w-6xl mx-auto px-4 h-14 flex items-center justify-between">
+      <div class="font-bold text-lg text-indigo-600">LearnPulse LMS</div>
+      <div class="flex items-center gap-4 text-sm">
+        <button onclick="showTab('home')" class="hover:text-indigo-600 font-medium">For You</button>
+        <button onclick="showTab('catalog')" class="hover:text-indigo-600 font-medium">Catalog</button>
+        <button onclick="showTab('goals')" class="hover:text-indigo-600 font-medium">Skill-Gap</button>
+        <button onclick="showTab('analytics')" class="hover:text-indigo-600 font-medium">Analytics</button>
+        <button id="authBtn" onclick="loginDemo()" class="bg-indigo-600 text-white px-3 py-1.5 rounded-lg text-xs font-semibold">Sign in (Demo Student)</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 py-6 space-y-6">
+    <section id="tab-home" class="space-y-6">
+      <div class="bg-indigo-600 text-white rounded-2xl p-6">
+        <h1 class="text-2xl font-bold">Recommended For You</h1>
+        <p class="text-sm text-indigo-100 mt-1">Hybrid TF-IDF + item-item co-occurrence + skill-gap recommendations.</p>
+      </div>
+      <div id="reco-user-grid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4"></div>
+    </section>
+
+    <section id="tab-catalog" class="hidden space-y-4">
+      <div class="flex flex-wrap gap-3 bg-white p-4 border rounded-xl">
+        <input id="q" oninput="loadSearch()" placeholder="Search courses (typo-tolerant)..." class="border rounded-lg px-3 py-2 text-sm flex-1" />
+        <select id="level" onchange="loadSearch()" class="border rounded-lg px-3 py-2 text-sm">
+          <option value="">All Levels</option>
+          <option value="BEGINNER">BEGINNER</option>
+          <option value="INTERMEDIATE">INTERMEDIATE</option>
+          <option value="ADVANCED">ADVANCED</option>
+        </select>
+      </div>
+      <div id="catalog-grid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4"></div>
+    </section>
+
+    <section id="tab-detail" class="hidden space-y-6"></section>
+
+    <section id="tab-goals" class="hidden space-y-4">
+      <div class="bg-white border rounded-2xl p-5 space-y-3">
+        <h2 class="text-xl font-bold">Career Skill-Gap Analyzer</h2>
+        <input id="uSkills" value="Python, SQL" class="w-full border rounded-lg px-3 py-2 text-sm" />
+        <input id="tSkills" value="Python, SQL, Scikit-Learn, FastAPI, Docker" class="w-full border rounded-lg px-3 py-2 text-sm" />
+        <button onclick="runSkillGap()" class="bg-indigo-600 text-white px-4 py-2 rounded-lg text-sm font-semibold">Analyze Missing Skills</button>
+      </div>
+      <div id="gap-result" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4"></div>
+    </section>
+
+    <section id="tab-analytics" class="hidden space-y-4">
+      <h2 class="text-xl font-bold">Platform Analytics KPIs</h2>
+      <div id="kpi-grid" class="grid grid-cols-2 md:grid-cols-4 gap-4"></div>
+    </section>
+  </main>
+
+  <script>
+    let token = localStorage.getItem('lp_token') || '';
+    let allCourses = [];
+
+    function showTab(name) {
+      ['home', 'catalog', 'detail', 'goals', 'analytics'].forEach(t => {
+        document.getElementById('tab-' + t).classList.toggle('hidden', t !== name);
+      });
+      if (name === 'catalog') loadSearch();
+      if (name === 'analytics') loadKpis();
+    }
+
+    function cardHtml(c) {
+      return `<div onclick="openCourse('${c.id}')" class="cursor-pointer bg-white border rounded-xl p-4 hover:shadow-md transition">
+        <div class="text-xs font-semibold text-indigo-600">${c.level}</div>
+        <div class="font-semibold mt-1">${c.title}</div>
+        <div class="text-xs text-slate-500 mt-1">${(c.skills || []).join(', ')}</div>
+      </div>`;
+    }
+
+    async function init() {
+      allCourses = await fetch('/courses').then(r => r.json());
+      const reco = await fetch('/reco/user?user_id=user-stu-1&k=4').then(r => r.json()).catch(() => ({ items: [] }));
+      const picks = (reco.items || []).map(id => allCourses.find(c => c.id === id)).filter(Boolean);
+      document.getElementById('reco-user-grid').innerHTML = (picks.length ? picks : allCourses.slice(0, 4)).map(cardHtml).join('');
+    }
+
+    async function loadSearch() {
+      const q = document.getElementById('q').value;
+      const level = document.getElementById('level').value;
+      const params = new URLSearchParams();
+      if (q) params.set('q', q);
+      if (level) params.set('level', level);
+      const res = await fetch('/search/courses?' + params.toString()).then(r => r.json());
+      document.getElementById('catalog-grid').innerHTML = (res.hits || []).map(cardHtml).join('');
+    }
+
+    async function openCourse(id) {
+      showTab('detail');
+      const [c, sim] = await Promise.all([
+        fetch('/courses/' + id).then(r => r.json()),
+        fetch('/reco/similar?course_id=' + id + '&k=3').then(r => r.json()).catch(() => ({ items: [] })),
+      ]);
+      const simCards = (sim.items || []).map(cid => allCourses.find(x => x.id === cid)).filter(Boolean).map(cardHtml).join('');
+      document.getElementById('tab-detail').innerHTML = `
+        <div class="bg-white border rounded-2xl p-6 space-y-3">
+          <div class="text-xs font-semibold text-indigo-600">${c.level}</div>
+          <h2 class="text-2xl font-bold">${c.title}</h2>
+          <p class="text-sm text-slate-600">${c.desc}</p>
+          <div class="text-xs text-slate-500">Lessons: ${(c.lessons || []).length} • Avg Rating: ${c.avgRating || 'N/A'}</div>
+        </div>
+        <div><h3 class="font-semibold mb-3">Similar Courses</h3><div class="grid grid-cols-1 md:grid-cols-3 gap-4">${simCards}</div></div>
+      `;
+    }
+
+    async function runSkillGap() {
+      const u = document.getElementById('uSkills').value.split(',').map(s => s.trim()).filter(Boolean);
+      const t = document.getElementById('tSkills').value.split(',').map(s => s.trim()).filter(Boolean);
+      const res = await fetch('/reco/skillgap', {
+        method: 'POST',
+        headers: { 'content-type': 'application/json' },
+        body: JSON.stringify({ user_skills: u, target_skills: t, k: 6 }),
+      }).then(r => r.json());
+      const picks = (res.items || []).map(id => allCourses.find(c => c.id === id)).filter(Boolean);
+      document.getElementById('gap-result').innerHTML = picks.map(cardHtml).join('');
+    }
+
+    async function loadKpis() {
+      const k = await fetch('/analytics/kpis').then(r => r.json());
+      document.getElementById('kpi-grid').innerHTML = Object.entries(k).map(([key, val]) =>
+        `<div class="bg-white border rounded-xl p-4"><div class="text-xs text-slate-500">${key}</div><div class="text-2xl font-bold mt-1">${val}</div></div>`
+      ).join('');
+    }
+
+    async function loginDemo() {
+      const res = await fetch('/auth/login', {
+        method: 'POST',
+        headers: { 'content-type': 'application/json' },
+        body: JSON.stringify({ email: 'asha@learnpulse.dev', password: 'student123' }),
+      }).then(r => r.json());
+      if (res.token) {
+        token = res.token;
+        localStorage.setItem('lp_token', token);
+        document.getElementById('authBtn').textContent = 'Signed in: ' + res.user.name;
+      }
+    }
+
+    init();
+  </script>
+</body>
+</html>

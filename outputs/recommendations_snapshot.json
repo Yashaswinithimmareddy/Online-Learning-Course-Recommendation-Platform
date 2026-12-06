@@ -1,0 +1,276 @@
+{
+  "generatedAt": "2026-12-06T08:37:41.358Z",
+  "syncStatus": {
+    "courses": 9,
+    "events": 20,
+    "ok": true
+  },
+  "homeForYou_Asha": {
+    "details": [
+      {
+        "id": "course-fastapi-ml",
+        "level": "INTERMEDIATE",
+        "reason": "hybrid_user_history",
+        "score": 0.4185,
+        "skills": [
+          "Docker",
+          "FastAPI",
+          "Python",
+          "REST APIs"
+        ],
+        "title": "High-Speed ML Microservices with FastAPI & Pydantic"
+      },
+      {
+        "id": "course-ml-sklearn",
+        "level": "INTERMEDIATE",
+        "reason": "hybrid_user_history",
+        "score": 0.3898,
+        "skills": [
+          "Machine Learning",
+          "Python",
+          "Scikit-Learn",
+          "TF-IDF"
+        ],
+        "title": "Applied Machine Learning & Recommender Systems"
+      },
+      {
+        "id": "course-nestjs-api",
+        "level": "INTERMEDIATE",
+        "reason": "hybrid_user_history",
+        "score": 0.0556,
+        "skills": [
+          "NestJS",
+          "PostgreSQL",
+          "Prisma",
+          "TypeScript"
+        ],
+        "title": "Production REST APIs with NestJS, Prisma & PostgreSQL"
+      },
+      {
+        "id": "course-nextjs-ui",
+        "level": "BEGINNER",
+        "reason": "hybrid_user_history",
+        "score": 0.0444,
+        "skills": [
+          "Next.js",
+          "React",
+          "Tailwind CSS",
+          "TypeScript"
+        ],
+        "title": "Modern Full-Stack UI with Next.js App Router & Tailwind"
+      }
+    ],
+    "items": [
+      "course-fastapi-ml",
+      "course-ml-sklearn",
+      "course-nestjs-api",
+      "course-nextjs-ui"
+    ],
+    "user_id": "user-stu-1"
+  },
+  "coldStart_Priya": {
+    "details": [
+      {
+        "id": "course-py-etl",
+        "level": "BEGINNER",
+        "reason": "popular_cold_start",
+        "score": 13.5,
+        "skills": [
+          "ETL",
+          "Pandas",
+          "Python",
+          "SQL"
+        ],
+        "title": "Python for Data Engineering & ETL Pipelines"
+      },
+      {
+        "id": "course-ml-sklearn",
+        "level": "INTERMEDIATE",
+        "reason": "popular_cold_start",
+        "score": 5,
+        "skills": [
+          "Machine Learning",
+          "Python",
+          "Scikit-Learn",
+          "TF-IDF"
+        ],
+        "title": "Applied Machine Learning & Recommender Systems"
+      },
+      {
+        "id": "course-nestjs-api",
+        "level": "INTERMEDIATE",
+        "reason": "popular_cold_start",
+        "score": 5,
+        "skills": [
+          "NestJS",
+          "PostgreSQL",
+          "Prisma",
+          "TypeScript"
+        ],
+        "title": "Production REST APIs with NestJS, Prisma & PostgreSQL"
+      },
+      {
+        "id": "course-nextjs-ui",
+        "level": "BEGINNER",
+        "reason": "popular_cold_start",
+        "score": 4,
+        "skills": [
+          "Next.js",
+          "React",
+          "Tailwind CSS",
+          "TypeScript"
+        ],
+        "title": "Modern Full-Stack UI with Next.js App Router & Tailwind"
+      }
+    ],
+    "items": [
+      "course-py-etl",
+      "course-ml-sklearn",
+      "course-nestjs-api",
+      "course-nextjs-ui"
+    ],
+    "user_id": "user-3694708c"
+  },
+  "similarCourses_PythonETL": {
+    "course_id": "course-py-etl",
+    "details": [
+      {
+        "contentSim": 0.1058,
+        "cooccurrenceSim": 1,
+        "id": "course-fastapi-ml",
+        "level": "INTERMEDIATE",
+        "score": 0.3741,
+        "skills": [
+          "Docker",
+          "FastAPI",
+          "Python",
+          "REST APIs"
+        ],
+        "title": "High-Speed ML Microservices with FastAPI & Pydantic"
+      },
+      {
+        "contentSim": 0.0489,
+        "cooccurrenceSim": 1,
+        "id": "course-ml-sklearn",
+        "level": "INTERMEDIATE",
+        "score": 0.3342,
+        "skills": [
+          "Machine Learning",
+          "Python",
+          "Scikit-Learn",
+          "TF-IDF"
+        ],
+        "title": "Applied Machine Learning & Recommender Systems"
+      },
+      {
+        "contentSim": 0.0614,
+        "cooccurrenceSim": 0,
+        "id": "course-sql-analytics",
+        "level": "ADVANCED",
+        "score": 0.043,
+        "skills": [
+          "Analytics",
+          "PostgreSQL",
+          "SQL"
+        ],
+        "title": "PostgreSQL Performance & Product Analytics Engineering"
+      },
+      {
+        "contentSim": 0.0497,
+        "cooccurrenceSim": 0,
+        "id": "course-f4e0cf3a",
+        "level": "ADVANCED",
+        "score": 0.0348,
+        "skills": [
+          "FastAPI",
+          "Python",
+          "Search",
+          "TF-IDF"
+        ],
+        "title": "Vector Search & Retrieval-Augmented Generation"
+      }
+    ],
+    "items": [
+      "course-fastapi-ml",
+      "course-ml-sklearn",
+      "course-sql-analytics",
+      "course-f4e0cf3a"
+    ]
+  },
+  "skillGap_DataToMLOps": {
+    "details": [
+      {
+        "coversMissingSkills": [
+          "Docker",
+          "FastAPI"
+        ],
+        "id": "course-fastapi-ml",
+        "level": "INTERMEDIATE",
+        "score": 0.5741,
+        "skills": [
+          "Docker",
+          "FastAPI",
+          "Python",
+          "REST APIs"
+        ],
+        "title": "High-Speed ML Microservices with FastAPI & Pydantic"
+      },
+      {
+        "coversMissingSkills": [
+          "Scikit-Learn"
+        ],
+        "id": "course-ml-sklearn",
+        "level": "INTERMEDIATE",
+        "score": 0.3426,
+        "skills": [
+          "Machine Learning",
+          "Python",
+          "Scikit-Learn",
+          "TF-IDF"
+        ],
+        "title": "Applied Machine Learning & Recommender Systems"
+      },
+      {
+        "coversMissingSkills": [
+          "Docker"
+        ],
+        "id": "course-docker-k8s",
+        "level": "ADVANCED",
+        "score": 0.2685,
+        "skills": [
+          "CI/CD",
+          "Docker",
+          "Kubernetes",
+          "Observability"
+        ],
+        "title": "Docker Compose & Production Deployment for Microservices"
+      },
+      {
+        "coversMissingSkills": [
+          "FastAPI"
+        ],
+        "id": "course-f4e0cf3a",
+        "level": "ADVANCED",
+        "score": 0.25,
+        "skills": [
+          "FastAPI",
+          "Python",
+          "Search",
+          "TF-IDF"
+        ],
+        "title": "Vector Search & Retrieval-Augmented Generation"
+      }
+    ],
+    "items": [
+      "course-fastapi-ml",
+      "course-ml-sklearn",
+      "course-docker-k8s",
+      "course-f4e0cf3a"
+    ],
+    "missingSkills": [
+      "Scikit-Learn",
+      "FastAPI",
+      "Docker"
+    ]
+  }
+}

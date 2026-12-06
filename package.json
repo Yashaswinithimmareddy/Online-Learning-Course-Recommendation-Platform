@@ -1,0 +1,13 @@
+{
+  "name": "online-learning-course-recommendation-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Full-stack Online Learning & Course Recommendation Platform (Next.js, NestJS, Prisma, Meilisearch, FastAPI, Docker)",
+  "scripts": {
+    "local:e2e": "node local-runner/run_e2e.mjs",
+    "local:serve": "node local-runner/server.mjs",
+    "test:reco": "pytest local-runner/test_reco_local.py -v",
+    "docker:up": "docker compose -f infra/docker-compose.yml up --build",
+    "docker:down": "docker compose -f infra/docker-compose.yml down"
+  }
+}

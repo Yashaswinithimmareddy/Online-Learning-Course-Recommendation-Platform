@@ -1,0 +1,74 @@
+{
+  "authRegister": {
+    "status": 201,
+    "user": {
+      "id": "user-3694708c",
+      "email": "priya.sharma@learnpulse.dev",
+      "name": "Priya Sharma",
+      "role": "STUDENT"
+    }
+  },
+  "authLogin": {
+    "status": 200,
+    "user": {
+      "id": "user-stu-1",
+      "email": "asha@learnpulse.dev",
+      "name": "Asha Reddy",
+      "role": "STUDENT"
+    }
+  },
+  "courseCreated": {
+    "id": "course-f4e0cf3a",
+    "title": "Vector Search & Retrieval-Augmented Generation",
+    "subtitle": "Embeddings, semantic indexing, and hybrid ranking",
+    "desc": "Combine dense embeddings with lexical TF-IDF and Meilisearch filters for production RAG.",
+    "level": "ADVANCED",
+    "tags": [
+      "rag",
+      "search",
+      "embeddings",
+      "python"
+    ],
+    "thumbUrl": "",
+    "authorId": "user-inst-1",
+    "createdAt": "2026-12-06T08:37:41.018Z",
+    "skills": [
+      "FastAPI",
+      "Python",
+      "Search",
+      "TF-IDF"
+    ],
+    "lessons": [],
+    "quizzes": [],
+    "ratings": [],
+    "avgRating": 0,
+    "ratingsCount": 0
+  },
+  "searchTypo": {
+    "query": "pythn",
+    "level": "BEGINNER",
+    "hitCount": 1,
+    "titles": [
+      "Python for Data Engineering & ETL Pipelines"
+    ]
+  },
+  "searchBySkill": {
+    "skill": "FastAPI",
+    "hitCount": 2,
+    "titles": [
+      "High-Speed ML Microservices with FastAPI & Pydantic",
+      "Vector Search & Retrieval-Augmented Generation"
+    ]
+  },
+  "enrollmentAndCertificate": {
+    "enrollmentId": "enr-db070252",
+    "quizScorePct": 100,
+    "certificate": {
+      "id": "cert-0938a385",
+      "user_id": "user-stu-1",
+      "course_id": "course-ml-sklearn",
+      "code": "LP-77425DF5",
+      "issued_at": "2026-12-06T08:37:41.254Z"
+    }
+  }
+}

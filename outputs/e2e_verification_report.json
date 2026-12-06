@@ -1,0 +1,29 @@
+{
+  "status": "PASSED",
+  "executedAt": "2026-12-06T08:37:41.358Z",
+  "checks": [
+    "Auth register, login, JWT verification & role guard",
+    "Instructor course & lesson creation",
+    "Typo-tolerant & faceted course search",
+    "ETL export (JSON + CSV) & scikit-learn recommender /_load",
+    "Hybrid recommendations: /recommend/user, /recommend/similar, /recommend/skillgap",
+    "Wishlist, enrollment, 90%+ lesson progress completion",
+    "Quiz grading (100%) & automatic certificate generation",
+    "Course rating & Analytics KPIs"
+  ],
+  "metrics": {
+    "totalCourses": 9,
+    "totalInteractions": 20,
+    "issuedCertificateCode": "LP-77425DF5",
+    "kpis": {
+      "views": 5,
+      "enrolls": 5,
+      "completedEnrollments": 2,
+      "totalInteractions": 20,
+      "enrollConversionPct": 100,
+      "lessonCompletionPct": 100,
+      "quizPassRatePct": 100,
+      "recommendationCtrPct": 40
+    }
+  }
+}

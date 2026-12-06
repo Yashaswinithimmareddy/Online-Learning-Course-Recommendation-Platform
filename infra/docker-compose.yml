@@ -1,0 +1,61 @@
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: lms
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+
+  meili:
+    image: getmeili/meilisearch:v1.11
+    environment:
+      MEILI_NO_ANALYTICS: "true"
+      MEILI_MASTER_KEY: masterKey
+    ports:
+      - "7700:7700"
+
+  api:
+    build: ../apps/api
+    environment:
+      DATABASE_URL: postgresql://postgres:postgres@db:5432/lms
+      REDIS_URL: redis://redis:6379
+      JWT_SECRET: change-me-in-production
+      MEILI_HOST: http://meili:7700
+      MEILI_API_KEY: masterKey
+      RECO_SERVICE_URL: http://reco:8000
+    depends_on:
+      - db
+      - redis
+      - meili
+    ports:
+      - "3001:3001"
+
+  reco:
+    build: ../apps/reco
+    depends_on:
+      - api
+    ports:
+      - "8000:8000"
+
+  web:
+    build: ../apps/web
+    environment:
+      API_INTERNAL_URL: http://api:3001
+      RECO_INTERNAL_URL: http://reco:8000
+    depends_on:
+      - api
+      - reco
+    ports:
+      - "3000:3000"
+
+volumes:
+  pgdata:

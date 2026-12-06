@@ -1,0 +1,9 @@
+[2026-12-06T08:37:34.195Z] Starting Python scikit-learn Recommender service...
+[2026-12-06T08:37:40.599Z] Services ready -> API: ok, Reco: ok (sklearn-tfidf-hybrid)
+[2026-12-06T08:37:40.803Z] Registered student priya.sharma@learnpulse.dev (user-3694708c)
+[2026-12-06T08:37:41.054Z] Instructor created course course-f4e0cf3a with 1 new lesson
+[2026-12-06T08:37:41.103Z] Search verified: typo query "pythn" -> 1 hits; skill "FastAPI" -> 2 hits
+[2026-12-06T08:37:41.145Z] Synced recommender via ETL: 9 courses, 13 events
+[2026-12-06T08:37:41.188Z] Recommendations verified: Asha=course-fastapi-ml,course-ml-sklearn,course-nestjs-api,course-nextjs-ui; Similar(py-etl)=course-fastapi-ml
+[2026-12-06T08:37:41.277Z] Completed course-ml-sklearn, passed quiz 100%, issued certificate LP-77425DF5
+[2026-12-06T08:37:41.358Z] Final ETL export: 9 courses -> data/courses_catalog.json, 20 events -> data/interactions_export.csv
